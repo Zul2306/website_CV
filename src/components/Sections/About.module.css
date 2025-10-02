@@ -1,0 +1,268 @@
+.about {
+  padding: 6rem 2rem;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.sectionTitle {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 4rem;
+  text-align: center;
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.sectionTitle::after {
+  content: "";
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 4px;
+  background: linear-gradient(90deg, #4a9eff, #667eea);
+  border-radius: 2px;
+}
+
+.aboutContainer {
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+/* Main Card */
+.mainCard {
+  text-align: center;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.cardTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 1.5rem;
+}
+
+.description {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #444444;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Info Grid */
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.infoCard {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 0.5rem;
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.6s ease-out backwards;
+  animation-delay: calc(var(--animation-order) * 0.1s);
+}
+
+.infoGrid > div:nth-child(1) .infoCard {
+  --animation-order: 1;
+}
+
+.infoGrid > div:nth-child(2) .infoCard {
+  --animation-order: 2;
+}
+
+.infoGrid > div:nth-child(3) .infoCard {
+  --animation-order: 3;
+}
+
+.infoGrid > div:nth-child(4) .infoCard {
+  --animation-order: 4;
+}
+
+.infoGrid > div:nth-child(5) .infoCard {
+  --animation-order: 5;
+}
+
+.infoGrid > div:nth-child(6) .infoCard {
+  --animation-order: 6;
+}
+
+.infoGrid > div:hover .infoCard {
+  transform: translateY(-5px);
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  color: #4a9eff;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+
+.infoGrid > div:hover .icon {
+  color: #667eea;
+  transform: scale(1.1) rotate(5deg);
+}
+
+.infoContent {
+  flex: 1;
+}
+
+.infoContent h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #666666;
+  margin: 0 0 0.25rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.infoContent p {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .about {
+    padding: 5rem 2rem;
+  }
+
+  .sectionTitle {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .cardTitle {
+    font-size: 1.75rem;
+  }
+
+  .description {
+    font-size: 1.1rem;
+  }
+
+  .infoGrid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.25rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding: 4rem 1.5rem;
+  }
+
+  .sectionTitle {
+    font-size: 2.2rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .sectionTitle::after {
+    width: 80px;
+    height: 3px;
+  }
+
+  .aboutContainer {
+    gap: 2rem;
+  }
+
+  .cardTitle {
+    font-size: 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .description {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  .infoGrid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+  }
+
+  .icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .infoContent h4 {
+    font-size: 0.9rem;
+  }
+
+  .infoContent p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about {
+    padding: 3rem 1rem;
+  }
+
+  .sectionTitle {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+  }
+
+  .aboutContainer {
+    gap: 1.5rem;
+  }
+
+  .cardTitle {
+    font-size: 1.35rem;
+  }
+
+  .description {
+    font-size: 0.95rem;
+  }
+
+  .infoGrid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .infoCard {
+    gap: 1rem;
+  }
+
+  .icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .infoContent h4 {
+    font-size: 0.85rem;
+  }
+
+  .infoContent p {
+    font-size: 0.95rem;
+  }
+}

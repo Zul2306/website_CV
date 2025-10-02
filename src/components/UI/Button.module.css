@@ -1,0 +1,23 @@
+/* src/components/UI/Button.module.css */
+.button {
+  background-color: #1e90ff; /* warna dasar tombol */
+  color: #fff;              /* teks putih */
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  background-color: #187bcd; /* biru lebih gelap */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}

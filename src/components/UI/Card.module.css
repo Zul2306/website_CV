@@ -1,0 +1,145 @@
+/* Base Card Styles */
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+/* Variant Styles */
+.default {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.default:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+}
+
+.outlined {
+  border: 2px solid #e0e0e0;
+  box-shadow: none;
+}
+
+.outlined:hover {
+  border-color: #4a9eff;
+  box-shadow: 0 4px 12px rgba(74, 158, 255, 0.1);
+}
+
+.elevated {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.elevated:hover {
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+  transform: translateY(-6px);
+}
+
+.flat {
+  box-shadow: none;
+  background-color: #f5f5f5;
+}
+
+.flat:hover {
+  background-color: #eeeeee;
+}
+
+.gradient {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+.gradient:hover {
+  box-shadow: 0 12px 28px rgba(102, 126, 234, 0.4);
+  transform: translateY(-4px);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.glass:hover {
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Size Styles */
+.small {
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.medium {
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.large {
+  padding: 3rem;
+  border-radius: 16px;
+}
+
+.xlarge {
+  padding: 4rem;
+  border-radius: 20px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .card {
+    padding: 1.5rem;
+  }
+
+  .small {
+    padding: 0.75rem;
+  }
+
+  .medium {
+    padding: 1.5rem;
+  }
+
+  .large {
+    padding: 2rem;
+  }
+
+  .xlarge {
+    padding: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 1rem;
+    border-radius: 10px;
+  }
+
+  .small {
+    padding: 0.5rem;
+    border-radius: 6px;
+  }
+
+  .medium {
+    padding: 1rem;
+    border-radius: 10px;
+  }
+
+  .large {
+    padding: 1.5rem;
+    border-radius: 12px;
+  }
+
+  .xlarge {
+    padding: 2rem;
+    border-radius: 14px;
+  }
+}
+/* Custom Width & Height Support */
+.card {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
